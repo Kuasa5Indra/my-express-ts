@@ -1,0 +1,8 @@
+{
+	"printWidth": 100,
+	"useTabs": true,
+	"singleQuote": true,
+	"objectWrap": "collapse",
+	"endOfLine": "auto",
+	"experimentalTernaries": true
+}
